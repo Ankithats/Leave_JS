@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Leave System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Employee Leave Management</h1>
+
+    <div class="form">
+
+        <h2>Apply for Leave</h2>
+
+        <label>Employee Name</label>
+        <input type="text" id="name">
+
+        <label>Leave Date</label>
+        <input type="date" id="date">
+
+        <label>Number of Days</label>
+        <input type="number" id="days">
+
+        <label>Reason</label>
+        <textarea id="reason"></textarea>
+
+        <button id="apply">Apply Leave</button>
+
+    </div>
+
+
+    <div class="application">
+
+        <h2>Leave Application</h2>
+
+        <p id="details">No application submitted.</p>
+
+        <button id="approve">Approve</button>
+
+        <button id="reject">Reject</button>
+
+        <h3 id="status"></h3>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
